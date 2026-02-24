@@ -1,0 +1,92 @@
+.tutorial-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.85);
+    backdrop-filter: blur(10px);
+    z-index: 2000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem;
+}
+
+.tutorial-card {
+    background: var(--bg-card);
+    border: 1px solid var(--cyan);
+    box-shadow: 0 0 30px rgba(0, 245, 255, 0.2);
+    border-radius: var(--radius-lg);
+    padding: 2.5rem;
+    max-width: 650px;
+    /* Wider to fit long words */
+    width: 90%;
+    text-align: center;
+    overflow: hidden;
+}
+
+.tutorial-icon {
+    font-size: 4rem;
+    margin-bottom: 1.5rem;
+    animation: float 3s ease-in-out infinite;
+}
+
+.tutorial-card h2 {
+    color: var(--cyan);
+    margin-bottom: 1rem;
+    font-size: 1.5rem;
+    overflow-wrap: break-word;
+    /* Prevent title overflow */
+}
+
+.tutorial-content {
+    color: var(--tech-white);
+    margin-bottom: 2rem;
+    min-height: 80px;
+    font-size: 1.1rem;
+    line-height: 1.6;
+}
+
+.tutorial-metrics {
+    text-align: left;
+    background: rgba(0, 0, 0, 0.3);
+    padding: 1rem;
+    border-radius: var(--radius-md);
+}
+
+.c-orange {
+    color: var(--orange);
+    font-weight: bold;
+}
+
+.c-cyan {
+    color: var(--cyan);
+    font-weight: bold;
+}
+
+.c-purple {
+    color: #a855f7;
+    font-weight: bold;
+}
+
+.tutorial-progress {
+    display: flex;
+    justify-content: center;
+    gap: 0.5rem;
+    margin-bottom: 2rem;
+}
+
+.dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: var(--tech-gray);
+    transition: all 0.3s ease;
+}
+
+.dot.active {
+    background: var(--cyan);
+    transform: scale(1.5);
+    box-shadow: 0 0 10px var(--cyan);
+}

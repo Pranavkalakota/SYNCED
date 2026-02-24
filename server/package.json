@@ -1,0 +1,21 @@
+{
+  "name": "synced-server",
+  "version": "1.0.0",
+  "description": "SYNCED - Real-time multiplayer strategy game server",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "ws": "^8.16.0",
+    "uuid": "^9.0.0",
+    "cors": "^2.8.5"
+  },
+  "devDependencies": {},
+  "keywords": ["game", "multiplayer", "websocket", "real-time"],
+  "author": "",
+  "license": "MIT"
+}
